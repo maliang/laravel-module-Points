@@ -1,0 +1,23 @@
+{
+    "name": "Points",
+    "alias": "points",
+    "description": "通用积分模块，提供积分获取和消费能力",
+    "keywords": ["points", "credit", "reward"],
+    "version": "1.0.0",
+    "type": "core",
+    "priority": 20,
+    "source": "core",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Points\\Providers\\PointsServiceProvider"
+    ],
+    "files": []
+}
